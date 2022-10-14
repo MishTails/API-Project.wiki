@@ -1,3 +1,6 @@
+## MeetUp Store Shape:
+
+```js
 store = {
   session: {},
   groups: {
